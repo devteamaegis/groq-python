@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 (2026-05-28)
+
+Full Changelog: [v1.4.0...v1.4.1](https://github.com/groq/groq-python/compare/v1.4.0...v1.4.1)
+
 ## 1.4.0 (2026-05-12)
 
 Full Changelog: [v1.3.0...v1.4.0](https://github.com/groq/groq-python/compare/v1.3.0...v1.4.0)
